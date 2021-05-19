@@ -6,5 +6,4 @@ Josep Capel, Jesús Matos
 ## Porque estas tecnologias?
 Hemos decidido escoger estas tecnologias ya que son muy utilizadas en el mercado actual.
 * JavaScript al tener un diseño para realizar interacciones pequeñas y específicas entre servidor y cliente, concuerda perfectamente con las características que buscamos a la hora de gestionar la API.
-* Heroku nos permite no tener que pensar en como será la infraestructura que la componga ya que ella misma se encarga por software de gestionarla, lo cual nos permite obtener mas tiempo para la creación de codigo.
-
+* Heroku crea internamente una infraestructura que se gestiona por el propio software, esto nos permite basarnos mas en la escritura del propio codigo, sin tener preocupaciones sobre la infraestructura que habria que montar para permitir tener un servidor que atienda peticiones.
