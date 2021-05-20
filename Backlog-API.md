@@ -1,8 +1,9 @@
 # Backlog API
 Josep Capel, Jesús Matos
 ## Tecnologías Utilitzadas 🛠️
+* [NodeJS](https://nodejs.org/es/) - Entorno de ejecución de JavaScript
 * [JavaScript](https://developer.mozilla.org/es/docs/Web/JavaScript) - Lenguaje para crear los Endpoints.
-* [Heroku](https://www.heroku.com/) - Gestionará las peticiones de los Endpoints.
+* [Heroku](https://www.heroku.com/) - Gestionará las peticiones de los Endpoints como PaaS.
 ## Porque estas tecnologias?
 Hemos decidido escoger estas tecnologias ya que son muy utilizadas en el mercado actual.
 * JavaScript al tener un diseño para realizar interacciones pequeñas y específicas entre servidor y cliente, concuerda perfectamente con las características que buscamos a la hora de gestionar la API.
